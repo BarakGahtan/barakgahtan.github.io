@@ -179,3 +179,8 @@ The ACML PDF links (pubs 12, 14) now serve the 16-page camera-ready papers from 
 uploads); the supplements are separate files behind a new "Supplement" link. Pub 11 has a "Talk" link to the SGP 2026 YouTube
 recording. Schema gained optional `supplement` and `talk`. Open: PMLR v353 still 404 on 2026-11-27 (add publisher links when live);
 ACML posters exist in `~/Desktop/Barak's folder/accepted-acml2026/*/poster*` and `acml-talk-poster` if Barak wants them on the site.
+
+## 2026-12-09: family bio removed
+Barak asked to remove the family bio ("it is redundant"). The "Outside of work" section (family details plus a running summary)
+is gone from the Research page, which now ends with the "Across projects" paragraph. The running facts were already on /running/
+and in the CV's personal line. Rule added to CLAUDE.md: no family details on the site.

@@ -15,6 +15,8 @@ the old site is tagged `jekyll-final` and kept on branch `jekyll-archive`.
   `src/lib/site.ts` for templates). Raw HTML anchors in Markdown need the attributes written by hand.
 - No em-dashes anywhere on the site. Dates in `news.yaml` are quoted strings.
 - Never put the phone number on the web CV. The Word CV in iCloud remains the PDF master.
+- No family details anywhere on the site (Barak removed the "Outside of work" bio on 2026-12-09; the Jekyll archive still has
+  it, never port it back). Running lives on /running/ and in the CV's personal line.
 - The Apple engagement (independent contractor, Video Engineering, May to October 2026) is over. Every mention
   on the site is past tense with its dates; never present it as a current role or affiliation. Apple stays out of the
   home highlights row (Barak, 2026-11-20); it appears only as past experience (home intro, Research page, CV, news).
