@@ -184,3 +184,10 @@ ACML posters exist in `~/Desktop/Barak's folder/accepted-acml2026/*/poster*` and
 Barak asked to remove the family bio ("it is redundant"). The "Outside of work" section (family details plus a running summary)
 is gone from the Research page, which now ends with the "Across projects" paragraph. The running facts were already on /running/
 and in the CV's personal line. Rule added to CLAUDE.md: no family details on the site.
+
+## 2026-12-25: new profile photo
+Barak's studio portrait `~/Downloads/Gahtan_Barak_700-1/Gahtan_Barak_700-0152.jpg` (2048x1366, sRGB, shoot of 23 frames) replaces the
+old outdoor photo. Square crop x528-1528, y15-1015, resized to 800x800 JPEG q86, sRGB ICC kept, no EXIF (Pillow from the wiki venv).
+Saved over `public/images/email-picture.jpeg`, so the hero photo and the Open Graph image (Base.astro) both use it with no code change.
+Dark mode: the black T-shirt meets the dark page background at the bottom of the circle (same as the old navy jacket); a faint ring
+on `.hero__photo` was offered, not applied.
