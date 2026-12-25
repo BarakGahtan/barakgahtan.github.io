@@ -195,3 +195,5 @@ on `.hero__photo` was offered, not applied.
 ## 2026-12-25 (later): job title is now "AI Research Scientist"
 Barak: "change all my job description to AI Research Scientist". Replaced "AI Researcher" in the home lede, Research page, CV summary,
 CV experience role and the November news item (plus the CLAUDE.md rule). The site title stays "Deep learning researcher".
+Later the same day Barak pointed at the CV header: the tagline under his name is now "AI Research Scientist · PhD, Technion (2026) ·
+Tel Aviv, Israel". Home h1 and tab title still say "Deep learning researcher".

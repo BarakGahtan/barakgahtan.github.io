@@ -1,6 +1,6 @@
 # Web CV. The Word document in iCloud (Barak Folder/CV) remains the master for the PDF version.
 name: Barak Gahtan
-tagline: Deep learning researcher · PhD, Technion (2026) · Tel Aviv, Israel
+tagline: AI Research Scientist · PhD, Technion (2026) · Tel Aviv, Israel
 # One string per paragraph: current work first, then the PhD.
 summary:
   - Currently an AI Research Scientist at a stealth company, working on LLM inference and post-training.
