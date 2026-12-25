@@ -3,7 +3,7 @@ name: Barak Gahtan
 tagline: Deep learning researcher · PhD, Technion (2026) · Tel Aviv, Israel
 # One string per paragraph: current work first, then the PhD.
 summary:
-  - Currently an AI Researcher at a stealth company, working on LLM inference and post-training.
+  - Currently an AI Research Scientist at a stealth company, working on LLM inference and post-training.
   - >-
     PhD in Computer Science from the Technion (2026), with research spanning physiological state from wearables
     and video, physical spread processes, encrypted network traffic, and the internals of language models.
@@ -14,7 +14,7 @@ summary:
 methods: State-space and temporal modeling, Kalman filtering, neural ODEs, differentiable PDE solvers, physics-informed deep learning, LLM analysis, signal processing.
 tools: Python, PyTorch, CUDA, DDP, Slurm, Hugging Face, NumPy, pandas, Linux, Git.
 experience:
-  - role: AI Researcher
+  - role: AI Research Scientist
     org: Stealth company
     dates: November 2026 – present
     bullets:

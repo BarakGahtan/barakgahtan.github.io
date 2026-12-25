@@ -191,3 +191,7 @@ old outdoor photo. Square crop x528-1528, y15-1015, resized to 800x800 JPEG q86,
 Saved over `public/images/email-picture.jpeg`, so the hero photo and the Open Graph image (Base.astro) both use it with no code change.
 Dark mode: the black T-shirt meets the dark page background at the bottom of the circle (same as the old navy jacket); a faint ring
 on `.hero__photo` was offered, not applied.
+
+## 2026-12-25 (later): job title is now "AI Research Scientist"
+Barak: "change all my job description to AI Research Scientist". Replaced "AI Researcher" in the home lede, Research page, CV summary,
+CV experience role and the November news item (plus the CLAUDE.md rule). The site title stays "Deep learning researcher".

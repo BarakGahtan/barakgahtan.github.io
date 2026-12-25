@@ -5,7 +5,7 @@ eyebrow: About
 description: "I work on LLM inference and post-training. During my PhD I worked on physiological sensing from wearables and video, differentiable physics solvers, network traffic as time series, and diagnostics for language models."
 ---
 
-I currently work on **large language model inference and post-training** as an AI Researcher at a stealth company.
+I currently work on **large language model inference and post-training** as an AI Research Scientist at a stealth company.
 
 I completed my PhD in Computer Science at the Technion in 2026, supervised by Prof. Alex Bronstein and Prof. Reuven Cohen. My PhD research spanned very different areas: exercise physiology from wearables and video, differentiable physics solvers for wildfire spread, encrypted network traffic, and diagnostics for large language models. Across them I built **task-specific deep learning systems for complex temporal and spatiotemporal data**, usually noisy, partially missing, and collected outside controlled lab conditions, and I brought domain structure (physiology, geometry/physics, or network behavior) into modern models so they are not only accurate, but also interpretable and reliable in practice. From May to October 2026 I also worked as an independent contractor with Apple's Video Engineering group, modeling physiological state from 3D human pose in video.
 
